@@ -4,181 +4,152 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071b33">
-<meta name="description" content="MUSA ABBA DATA - Reliable Airtime and Data Services across Nigeria.">
+<meta name="description" content="MUSA ABBA DATA - Fast, Easy and Reliable Airtime and Data Services.">
 <title>MUSA ABBA DATA | VTU Platform</title>
 
 <style>
 :root {
-    --navy:#071b33;
-    --blue:#102b49;
-    --dark:#061426;
-    --gold:#f4b329;
-    --white:#ffffff;
-    --muted:#cbd5e1;
+  --navy: #071b33;
+  --navy2: #102b49;
+  --gold: #f4b329;
+  --white: #ffffff;
+  --light: #f3f6fa;
+  --text: #172536;
+  --muted: #68788a;
+  --danger: #c62828;
+  --success: #16834a;
 }
-* {
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
+* { margin:0; padding:0; box-sizing:border-box; }
 body {
-    font-family:Arial,sans-serif;
-    background:var(--navy);
-    color:var(--white);
-    line-height:1.6;
+  font-family: Arial, sans-serif;
+  background: var(--light);
+  color: var(--text);
 }
 header {
-    background:var(--blue);
-    text-align:center;
-    padding:24px 12px;
-    border-bottom:3px solid var(--gold);
+  background: var(--navy);
+  color: white;
+  padding: 18px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
 }
-header h1 {
-    color:var(--gold);
-    font-size:29px;
-}
-header p { font-size:14px; }
-nav {
-    background:var(--dark);
-    padding:13px 8px;
-    display:flex;
-    justify-content:center;
-    flex-wrap:wrap;
-    gap:16px;
-    position:sticky;
-    top:0;
-    z-index:10;
-}
+.logo { font-size:21px; font-weight:bold; color:var(--gold); }
+.tagline { font-size:12px; margin-top:5px; color:#ddd; }
+nav { display:flex; gap:15px; flex-wrap:wrap; }
 nav a {
-    color:white;
-    text-decoration:none;
-    font-size:14px;
-    font-weight:bold;
+  color:white;
+  text-decoration:none;
+  font-size:14px;
 }
 nav a:hover { color:var(--gold); }
-.hero, section {
-    padding:42px 16px;
-    text-align:center;
-}
 .hero {
-    padding-top:70px;
-    padding-bottom:70px;
+  background:linear-gradient(120deg,var(--navy),var(--navy2));
+  color:white;
+  text-align:center;
+  padding:55px 18px;
 }
-h2 {
-    color:var(--gold);
-    margin-bottom:18px;
-}
-h3 { margin-bottom:10px; }
-p { overflow-wrap:anywhere; }
-button,.btn {
-    background:var(--gold);
-    color:var(--navy);
-    border:0;
-    padding:12px 20px;
-    border-radius:7px;
-    font-weight:bold;
-    cursor:pointer;
-    text-decoration:none;
-    display:inline-block;
-    font-size:14px;
-}
-button:disabled {
-    opacity:.5;
-    cursor:not-allowed;
-}
-input,select {
-    display:block;
-    width:100%;
-    padding:13px;
-    margin:10px 0 15px;
-    border:1px solid #ccc;
-    border-radius:6px;
-    font-size:16px;
-}
-label {
-    display:block;
-    text-align:left;
-    font-size:13px;
-    color:var(--muted);
+.hero h1 { font-size:30px; margin-bottom:12px; }
+.hero p { line-height:1.7; max-width:650px; margin:auto; }
+.hero strong { color:var(--gold); }
+.container {
+  width:92%;
+  max-width:900px;
+  margin:25px auto;
 }
 .card {
-    background:var(--blue);
-    border:1px solid var(--gold);
-    border-radius:12px;
-    padding:22px;
-    width:100%;
+  background:white;
+  padding:22px;
+  border-radius:12px;
+  margin-bottom:20px;
+  box-shadow:0 3px 14px rgba(0,0,0,.06);
 }
-.container {
-    width:100%;
-    max-width:900px;
-    margin:auto;
+h2 { color:var(--navy); margin-bottom:15px; }
+h3 { color:var(--navy); margin-bottom:10px; }
+input, select {
+  width:100%;
+  padding:13px;
+  margin:8px 0 14px;
+  border:1px solid #ccd4df;
+  border-radius:7px;
+  font-size:15px;
+  background:white;
 }
-.auth-grid,.grid {
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-    gap:18px;
-    max-width:850px;
-    margin:auto;
+button {
+  border:0;
+  padding:12px 18px;
+  border-radius:7px;
+  background:var(--gold);
+  color:var(--navy);
+  font-size:15px;
+  font-weight:bold;
+  cursor:pointer;
 }
-.auth-card { text-align:left; }
-.auth-card h3 { text-align:center; }
-.auth-card button { width:100%; }
-.dashboard {
-    max-width:850px;
-    margin:auto;
+button:hover { opacity:.9; }
+button:disabled { opacity:.6; cursor:not-allowed; }
+.secondary {
+  background:var(--navy);
+  color:white;
 }
-.wallet {
-    background:var(--dark);
-    border:2px solid var(--gold);
-    padding:25px;
-    border-radius:12px;
-    margin:20px 0;
-}
-.balance {
-    font-size:32px;
-    color:var(--gold);
-    font-weight:bold;
-    overflow-wrap:anywhere;
-}
-.wallet button { margin-top:12px; }
-.dashboard-card { text-align:left; }
-.dashboard-card button { width:100%; }
-.status {
-    margin:14px 0;
-    font-size:14px;
-    overflow-wrap:anywhere;
-}
-.success { color:#86efac; }
-.error { color:#fca5a5; }
-.muted { color:var(--muted); }
+.danger { background:#b3261e; color:white; }
+.small-btn { padding:9px 12px; font-size:13px; }
 .hidden { display:none !important; }
-hr {
-    border:0;
-    border-top:1px solid #52647a;
-    margin:20px 0;
+.message {
+  padding:12px;
+  border-radius:7px;
+  margin:12px 0;
+  display:none;
+  line-height:1.5;
+  font-size:14px;
 }
-.notice {
-    background:var(--dark);
-    border-left:4px solid var(--gold);
-    padding:14px;
-    text-align:left;
-    border-radius:5px;
-    font-size:13px;
-    margin:15px 0;
+.message.success { display:block; background:#e7f6ed; color:#126638; }
+.message.error { display:block; background:#fdeaea; color:#a51e1e; }
+.message.info { display:block; background:#eaf2fc; color:#174b82; }
+.balance {
+  background:var(--navy);
+  color:white;
+  padding:23px;
+  border-radius:12px;
+}
+.balance h2 { color:var(--gold); }
+.balance .amount { font-size:30px; font-weight:bold; margin:12px 0; }
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+}
+.service {
+  border:1px solid #e1e6ed;
+  border-radius:10px;
+  padding:18px;
+}
+.service p { color:var(--muted); line-height:1.5; font-size:14px; }
+.note {
+  background:#fff7df;
+  border-left:4px solid var(--gold);
+  padding:13px;
+  border-radius:5px;
+  line-height:1.5;
+  font-size:13px;
+  margin:12px 0;
 }
 footer {
-    background:var(--dark);
-    border-top:2px solid var(--gold);
-    text-align:center;
-    padding:25px 12px;
-    font-size:13px;
+  background:var(--navy);
+  color:white;
+  text-align:center;
+  padding:25px 12px;
+  margin-top:40px;
+  font-size:13px;
+  line-height:1.8;
 }
-@media(max-width:480px) {
-    header h1 { font-size:24px; }
-    nav { gap:11px; }
-    nav a { font-size:12px; }
-    .balance { font-size:27px; }
+label { font-size:14px; font-weight:bold; color:var(--navy); }
+.action-row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+@media(max-width:600px) {
+  header { justify-content:center; text-align:center; }
+  nav { justify-content:center; }
+  .hero h1 { font-size:24px; }
+  .container { width:94%; }
 }
 </style>
 </head>
@@ -186,644 +157,553 @@ footer {
 <body>
 
 <header>
-    <h1>MUSA ABBA DATA</h1>
-    <p>DATA & AIRTIME VTU PLATFORM</p>
-    <p>Your Reliability Is Our Priority.</p>
-</header>
-
-<nav>
+  <div>
+    <div class="logo">MUSA ABBA DATA</div>
+    <div class="tagline">Your Reliability Is Our Priority.</div>
+  </div>
+  <nav>
     <a href="#home">Home</a>
     <a href="#services">Services</a>
-    <a href="#networks">Networks</a>
     <a href="#account">Account</a>
-    <a href="#dashboard">Dashboard</a>
-    <a href="#about">About</a>
-</nav>
+  </nav>
+</header>
 
-<!-- HOME -->
-<div class="hero" id="home">
-    <h2>Welcome to MUSA ABBA DATA</h2>
-    <p>Fast, Easy and Reliable Airtime and Data Services.</p>
-    <br>
-    <a href="#account" class="btn">Get Started</a>
-</div>
-
-<!-- NETWORKS -->
-<section id="networks">
-    <div class="container">
-        <h2>Supported Networks</h2>
-        <div class="grid">
-            <div class="card"><h3>MTN</h3></div>
-            <div class="card"><h3>Airtel</h3></div>
-            <div class="card"><h3>Glo</h3></div>
-            <div class="card"><h3>9mobile</h3></div>
-        </div>
-    </div>
+<section class="hero" id="home">
+  <h1>DATA & AIRTIME VTU PLATFORM</h1>
+  <p>
+    Fast, Easy and Reliable Airtime and Data Services.
+    Enjoy convenient services across Nigeria.
+    <br><strong>Your Reliability Is Our Priority.</strong>
+  </p>
 </section>
 
-<!-- SERVICES -->
-<section id="services">
-    <div class="container">
-        <h2>Our Services</h2>
-        <div class="grid">
-            <div class="card">
-                <h3>Airtime Recharge</h3>
-                <p>Convenient airtime recharge services.</p>
-            </div>
-            <div class="card">
-                <h3>Data Subscription</h3>
-                <p>Mobile data services across supported networks.</p>
-            </div>
-            <div class="card">
-                <h3>Wallet Service</h3>
-                <p>View your wallet balance securely.</p>
-            </div>
-            <div class="card">
-                <h3>Transaction History</h3>
-                <p>Transaction history feature coming soon.</p>
-            </div>
-        </div>
+<main class="container">
+
+  <section class="card" id="account">
+    <div id="authSection">
+      <h2>Welcome to MUSA ABBA DATA</h2>
+      <p>Create an account or log in to access your dashboard.</p>
+
+      <div id="authMessage" class="message"></div>
+
+      <div id="loginPanel">
+        <h3>Login to Your Account</h3>
+
+        <form id="loginForm">
+          <label>Email Address</label>
+          <input type="email" id="loginEmail" required autocomplete="email">
+
+          <label>Password</label>
+          <input type="password" id="loginPassword" required autocomplete="current-password">
+
+          <button type="submit" id="loginBtn">Login</button>
+        </form>
+
+        <p style="margin-top:15px;">
+          Don't have an account?
+          <button type="button" class="secondary small-btn" id="showSignup">
+            Create Account
+          </button>
+        </p>
+
+        <p style="margin-top:12px;">
+          <button type="button" class="small-btn" id="forgotBtn">
+            Forgot Password?
+          </button>
+        </p>
+      </div>
+
+      <div id="signupPanel" class="hidden">
+        <h3>Create Your Account</h3>
+
+        <form id="signupForm">
+          <label>Full Name</label>
+          <input type="text" id="signupName" required autocomplete="name">
+
+          <label>Email Address</label>
+          <input type="email" id="signupEmail" required autocomplete="email">
+
+          <label>Password</label>
+          <input type="password" id="signupPassword" minlength="6" required autocomplete="new-password">
+
+          <button type="submit" id="signupBtn">Create Account</button>
+        </form>
+
+        <p style="margin-top:15px;">
+          Already registered?
+          <button type="button" class="secondary small-btn" id="showLogin">
+            Login
+          </button>
+        </p>
+      </div>
     </div>
-</section>
 
-<!-- ACCOUNT -->
-<section id="account">
-    <div class="container">
-        <h2>User Account</h2>
-
-        <div id="authBox" class="auth-grid">
-
-            <div class="card auth-card">
-                <h3>Create New Account</h3>
-                <form id="signupForm">
-                    <label>Full Name</label>
-                    <input id="fullName" type="text"
-                           placeholder="Enter your full name" required>
-
-                    <label>Email Address</label>
-                    <input id="signupEmail" type="email"
-                           placeholder="Enter your email" required>
-
-                    <label>Password</label>
-                    <input id="signupPassword" type="password"
-                           minlength="6"
-                           placeholder="Minimum 6 characters" required>
-
-                    <button type="submit" id="signupBtn">
-                        Create Account
-                    </button>
-                </form>
-            </div>
-
-            <div class="card auth-card">
-                <h3>Login to Account</h3>
-                <form id="loginForm">
-                    <label>Email Address</label>
-                    <input id="loginEmail" type="email"
-                           placeholder="Enter your email" required>
-
-                    <label>Password</label>
-                    <input id="loginPassword" type="password"
-                           placeholder="Enter your password" required>
-
-                    <button type="submit" id="loginBtn">
-                        Login
-                    </button>
-                </form>
-
-                <hr>
-
-                <button type="button" id="resetBtn"
-                        style="width:100%">
-                    Forgot Password?
-                </button>
-            </div>
+    <div id="dashboard" class="hidden">
+      <div class="action-row" style="justify-content:space-between;">
+        <div>
+          <h2>My Dashboard</h2>
+          <p id="welcomeText">Welcome!</p>
         </div>
-
-        <p id="authMessage" class="status" role="status"
-           aria-live="polite"></p>
-    </div>
-</section>
-
-<!-- USER DASHBOARD -->
-<section id="dashboard" class="hidden">
-    <div class="dashboard">
-
-        <h2>My Dashboard</h2>
-
-        <div class="card">
-            <h3>Welcome to MUSA ABBA DATA</h3>
-            <p id="profileName">Name: Loading...</p>
-            <p id="profileEmail">Email: Loading...</p>
-            <p id="profileId" class="muted"></p>
-        </div>
-
-        <!-- WALLET -->
-        <div class="wallet">
-            <h3>My Wallet Balance</h3>
-            <div class="balance" id="walletBalance">₦0.00</div>
-            <p id="walletStatus" class="muted">
-                Checking wallet...
-            </p>
-            <button type="button" id="refreshWalletBtn">
-                Refresh Wallet
-            </button>
-        </div>
-
-        <!-- AIRTIME -->
-        <div class="grid">
-
-            <div class="card dashboard-card">
-                <h3>Airtime Purchase</h3>
-
-                <form id="airtimeForm">
-                    <label>Select Network</label>
-                    <select id="airtimeNetwork" required>
-                        <option value="">Choose Network</option>
-                        <option value="MTN">MTN</option>
-                        <option value="Airtel">Airtel</option>
-                        <option value="Glo">Glo</option>
-                        <option value="9mobile">9mobile</option>
-                    </select>
-
-                    <label>Phone Number</label>
-                    <input id="airtimePhone" type="tel"
-                           placeholder="08012345678"
-                           pattern="[0-9]{11}" required>
-
-                    <label>Amount (₦)</label>
-                    <input id="airtimeAmount" type="number"
-                           min="50" placeholder="Enter amount" required>
-
-                    <button type="submit">
-                        Continue
-                    </button>
-                </form>
-            </div>
-
-            <!-- DATA -->
-            <div class="card dashboard-card">
-                <h3>Data Subscription</h3>
-
-                <form id="dataForm">
-                    <label>Select Network</label>
-                    <select id="dataNetwork" required>
-                        <option value="">Choose Network</option>
-                        <option value="MTN">MTN</option>
-                        <option value="Airtel">Airtel</option>
-                        <option value="Glo">Glo</option>
-                        <option value="9mobile">9mobile</option>
-                    </select>
-
-                    <label>Phone Number</label>
-                    <input id="dataPhone" type="tel"
-                           placeholder="08012345678"
-                           pattern="[0-9]{11}" required>
-
-                    <label>Data Plan</label>
-                    <select id="dataPlan" required>
-                        <option value="">Select Data Plan</option>
-                        <option value="500MB">500MB</option>
-                        <option value="1GB">1GB</option>
-                        <option value="2GB">2GB</option>
-                        <option value="5GB">5GB</option>
-                    </select>
-
-                    <button type="submit">
-                        Continue
-                    </button>
-                </form>
-            </div>
-        </div>
-
-        <div class="notice">
-            <strong>Important:</strong>
-            Airtime and data orders are not yet connected to a
-            VTU provider. These forms are for the interface only.
-            No money will be deducted and no transaction will be
-            submitted until the secure provider integration is ready.
-        </div>
-
-        <div class="card">
-            <h3>Transaction History</h3>
-            <p class="muted">
-                Your transaction history will appear here
-                after the transaction database is configured.
-            </p>
-        </div>
-
-        <br>
-
-        <button type="button" id="logoutBtn">
-            Logout
+        <button type="button" class="danger small-btn" id="logoutBtn">
+          Logout
         </button>
+      </div>
 
-        <p id="dashboardMessage" class="status"
-           role="status" aria-live="polite"></p>
+      <div id="dashboardMessage" class="message"></div>
 
+      <div class="balance" style="margin-top:20px;">
+        <h2>My Wallet Balance</h2>
+        <div class="amount" id="walletBalance">₦0.00</div>
+        <p id="walletCurrency">NGN</p>
+        <button type="button" id="refreshWalletBtn" style="margin-top:15px;">
+          Refresh Wallet
+        </button>
+      </div>
+
+      <div class="card" style="margin-top:20px;box-shadow:none;border:1px solid #e1e6ed;">
+        <h3>My Profile</h3>
+        <p><strong>Name:</strong> <span id="profileName">Loading...</span></p>
+        <p style="margin-top:10px;"><strong>Email:</strong> <span id="profileEmail">Loading...</span></p>
+      </div>
     </div>
-</section>
+  </section>
 
-<!-- ABOUT -->
-<section id="about">
-    <div class="container">
-        <h2>About MUSA ABBA DATA</h2>
-        <p>
-            MUSA ABBA DATA is a Data and Airtime VTU Platform
-            designed to provide convenient and reliable services
-            to customers across Nigeria.
-        </p>
-        <br>
-        <h3>Our Mission</h3>
-        <p>
-            Our mission is to provide convenient, affordable
-            and reliable airtime and data services.
-        </p>
+  <section class="card hidden" id="services">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="service">
+        <h3>Buy Airtime</h3>
+        <p>MTN, Airtel, Glo and 9mobile airtime services.</p>
+      </div>
+      <div class="service">
+        <h3>Buy Data</h3>
+        <p>Convenient data services for supported networks.</p>
+      </div>
+      <div class="service">
+        <h3>Wallet</h3>
+        <p>View your wallet balance securely.</p>
+      </div>
     </div>
-</section>
+  </section>
+
+  <section class="card hidden" id="purchaseSection">
+    <h2>Airtime Request</h2>
+    <div class="note">
+      Demo form only. Airtime purchases are not connected yet.
+      No payment or wallet deduction will take place.
+    </div>
+    <form id="airtimeForm">
+      <label>Select Network</label>
+      <select id="airtimeNetwork" required>
+        <option value="">Choose Network</option>
+        <option>MTN</option>
+        <option>Airtel</option>
+        <option>Glo</option>
+        <option>9mobile</option>
+      </select>
+
+      <label>Phone Number</label>
+      <input type="tel" id="airtimePhone" placeholder="08012345678" required>
+
+      <label>Amount (₦)</label>
+      <input type="number" id="airtimeAmount" min="50" step="1" required>
+
+      <button type="submit">Submit Demo Request</button>
+    </form>
+    <div id="airtimeMessage" class="message"></div>
+  </section>
+
+  <section class="card hidden" id="dataSection">
+    <h2>Data Request</h2>
+    <div class="note">
+      Demo form only. Data purchases are not connected yet.
+      No payment or wallet deduction will take place.
+    </div>
+    <form id="dataForm">
+      <label>Select Network</label>
+      <select id="dataNetwork" required>
+        <option value="">Choose Network</option>
+        <option>MTN</option>
+        <option>Airtel</option>
+        <option>Glo</option>
+        <option>9mobile</option>
+      </select>
+
+      <label>Phone Number</label>
+      <input type="tel" id="dataPhone" placeholder="08012345678" required>
+
+      <label>Select Data Plan</label>
+      <select id="dataPlan" required>
+        <option value="">Choose a plan</option>
+        <option>500MB</option>
+        <option>1GB</option>
+        <option>2GB</option>
+        <option>3GB</option>
+        <option>5GB</option>
+        <option>10GB</option>
+      </select>
+
+      <button type="submit">Submit Demo Request</button>
+    </form>
+    <div id="dataMessage" class="message"></div>
+  </section>
+
+  <section class="card hidden" id="historySection">
+    <h2>Transaction History</h2>
+    <p>Transaction history will appear here after we connect the secure transaction system.</p>
+  </section>
+
+  <section class="card">
+    <h2>About Us</h2>
+    <p style="line-height:1.7;">
+      MUSA ABBA DATA is committed to providing fast, easy and reliable
+      airtime and data services. Our goal is to make digital services
+      convenient and accessible across Nigeria.
+    </p>
+  </section>
+
+</main>
 
 <footer>
-    <h3>MUSA ABBA DATA</h3>
-    <p>Your Reliability Is Our Priority.</p>
-    <p>© 2026 Musa Abba Data. All Rights Reserved.</p>
+  <strong>MUSA ABBA DATA</strong><br>
+  Your Reliability Is Our Priority.<br>
+  © 2026 MUSA ABBA DATA. All Rights Reserved.
 </footer>
 
 <script type="module">
-
 import { createClient } from
-'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+  'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 
-// SUPABASE CONNECTION
-const SUPABASE_URL =
-'https://tllbpffnndvlwmgqiukn.supabase.co';
+const SUPABASE_URL = 'https://tllbpffnndvlwmgqiukn.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_q-njIWy0UZ9pcetV1QJD-g_g3y3p1s9';
 
-const SUPABASE_KEY =
-'sb_publishable_q-njIWy0UZ9pcetV1QJD-g_g3y3p1s9';
+const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
 
-const supabase = createClient(
-    SUPABASE_URL,
-    SUPABASE_KEY
-);
+const $ = (id) => document.getElementById(id);
 
-// ELEMENTS
-const authBox = document.getElementById('authBox');
-const dashboard = document.getElementById('dashboard');
+let currentUser = null;
+let dashboardLoadId = 0;
 
-const authMessage = document.getElementById('authMessage');
-const dashboardMessage =
-    document.getElementById('dashboardMessage');
-
-const walletBalance =
-    document.getElementById('walletBalance');
-
-const walletStatus =
-    document.getElementById('walletStatus');
-
-function showMessage(element, message, type = '') {
-    element.textContent = message;
-    element.className = 'status ' + type;
+function showMessage(id, message, type = 'info') {
+  const element = $(id);
+  element.textContent = message;
+  element.className = 'message ' + type;
 }
 
-// SHOW USER
-function showUser(user) {
-    if (user) {
-        authBox.classList.add('hidden');
-        dashboard.classList.remove('hidden');
-
-        document.getElementById('profileEmail').textContent =
-            'Email: ' + (user.email || '');
-
-        document.getElementById('profileId').textContent =
-            'Account ID: ' + user.id;
-
-        document.getElementById('profileName').textContent =
-            'Name: ' +
-            (user.user_metadata?.full_name || 'User');
-
-    } else {
-        authBox.classList.remove('hidden');
-        dashboard.classList.add('hidden');
-
-        walletBalance.textContent = '₦0.00';
-        walletStatus.textContent = 'Please login to view wallet.';
-    }
+function clearMessage(id) {
+  const element = $(id);
+  element.textContent = '';
+  element.className = 'message';
 }
 
-// LOAD PROFILE
+function setButtonLoading(buttonId, loading, normalText) {
+  const button = $(buttonId);
+  button.disabled = loading;
+  button.textContent = loading ? 'Please wait...' : normalText;
+}
+
+function showLoginPanel() {
+  $('loginPanel').classList.remove('hidden');
+  $('signupPanel').classList.add('hidden');
+  clearMessage('authMessage');
+}
+
+function showSignupPanel() {
+  $('loginPanel').classList.add('hidden');
+  $('signupPanel').classList.remove('hidden');
+  clearMessage('authMessage');
+}
+
+function showDashboard(user) {
+  currentUser = user || null;
+
+  const signedIn = Boolean(currentUser);
+
+  $('authSection').classList.toggle('hidden', signedIn);
+  $('dashboard').classList.toggle('hidden', !signedIn);
+
+  $('services').classList.toggle('hidden', !signedIn);
+  $('purchaseSection').classList.toggle('hidden', !signedIn);
+  $('dataSection').classList.toggle('hidden', !signedIn);
+  $('historySection').classList.toggle('hidden', !signedIn);
+
+  if (!signedIn) {
+    $('welcomeText').textContent = '';
+    $('profileName').textContent = '';
+    $('profileEmail').textContent = '';
+    $('walletBalance').textContent = '₦0.00';
+    $('walletCurrency').textContent = 'NGN';
+  } else {
+    $('welcomeText').textContent =
+      'Welcome, ' + (user.user_metadata?.full_name || user.email || 'User');
+  }
+}
+
+function formatNaira(value) {
+  const amount = Number(value);
+  if (!Number.isFinite(amount)) return '₦0.00';
+
+  return new Intl.NumberFormat('en-NG', {
+    style: 'currency',
+    currency: 'NGN',
+    minimumFractionDigits: 2
+  }).format(amount);
+}
+
 async function loadProfile(user) {
+  $('profileName').textContent =
+    user.user_metadata?.full_name || 'User';
 
-    const { data, error } = await supabase
-        .from('profiles')
-        .select('full_name, email')
-        .eq('id', user.id)
-        .maybeSingle();
+  $('profileEmail').textContent = user.email || '';
 
-    if (error) {
-        console.error('Profile error:', error);
-        return;
-    }
+  const { data, error } = await supabase
+    .from('profiles')
+    .select('full_name, email')
+    .eq('id', user.id)
+    .maybeSingle();
 
-    if (data) {
-        document.getElementById('profileName').textContent =
-            'Name: ' |||| data.full_name || 'User';
+  if (error) {
+    console.error('Profile loading error:', error.message);
+    return;
+  }
 
-        document.getElementById('profileEmail').textContent =
-            'Email: ' + (data.email || user.email || '');
-    }
+  if (data) {
+    $('profileName').textContent =
+      data.full_name || user.user_metadata?.full_name || 'User';
+
+    $('profileEmail').textContent =
+      data.email || user.email || '';
+  }
 }
 
-// LOAD WALLET
 async function loadWallet(user) {
+  $('walletBalance').textContent = 'Loading...';
 
-    walletBalance.textContent = 'Loading...';
-    walletStatus.textContent = 'Checking your wallet...';
+  const { data, error } = await supabase
+    .from('wallets')
+    .select('balance, currency')
+    .eq('user_id', user.id)
+    .maybeSingle();
 
-    const { data, error } = await supabase
-        .from('wallets')
-        .select('balance, currency')
-        .eq('user_id', user.id)
-        .maybeSingle();
-
-    if (error) {
-        console.error('Wallet error:', error);
-        walletBalance.textContent = 'Unavailable';
-        walletStatus.textContent =
-            'Unable to load wallet. Check wallet permissions.';
-        return;
-    }
-
-    if (!data) {
-        walletBalance.textContent = '₦0.00';
-        walletStatus.textContent =
-            'Wallet record not found. Please contact support.';
-        return;
-    }
-
-    const currency = data.currency || 'NGN';
-
-    const amount = Number(data.balance);
-
-    if (!Number.isFinite(amount)) {
-        walletBalance.textContent = 'Unavailable';
-        walletStatus.textContent = 'Invalid wallet balance.';
-        return;
-    }
-
-    walletBalance.textContent =
-        currency + ' ' + amount.toLocaleString('en-NG', {
-            minimumFractionDigits:2,
-            maximumFractionDigits:2
-        });
-
-    walletStatus.textContent = 'Wallet successfully loaded.';
-}
-
-// LOAD DASHBOARD
-async function loadDashboard(user) {
-    if (!user) return;
-
-    showUser(user);
-
-    await Promise.all([
-        loadProfile(user),
-        loadWallet(user)
-    ]);
-}
-
-// SIGN UP
-document.getElementById('signupForm')
-.addEventListener('submit', async (event) => {
-
-    event.preventDefault();
-
-    const button = document.getElementById('signupBtn');
-    button.disabled = true;
-
-    showMessage(authMessage, 'Creating account...');
-
-    const fullName =
-        document.getElementById('fullName').value.trim();
-
-    const email =
-        document.getElementById('signupEmail').value.trim();
-
-    const password =
-        document.getElementById('signupPassword').value;
-
-    try {
-
-        const { data, error } = await supabase.auth.signUp({
-            email,
-            password,
-            options: {
-                data: { full_name: fullName },
-                emailRedirectTo:
-                'https://musaabbaplaza001.github.io/Musa-Abba-Data/'
-            }
-        });
-
-        if (error) throw error;
-
-        event.target.reset();
-
-        if (data.session) {
-            await loadDashboard(data.user);
-            showMessage(authMessage,
-                'Account created successfully!', 'success');
-        } else {
-            showMessage(authMessage,
-                'Registration received. Please check your email and confirm your account.',
-                'success');
-        }
-
-    } catch (error) {
-        showMessage(authMessage, error.message, 'error');
-    } finally {
-        button.disabled = false;
-    }
-});
-
-// LOGIN
-document.getElementById('loginForm')
-.addEventListener('submit', async (event) => {
-
-    event.preventDefault();
-
-    const button = document.getElementById('loginBtn');
-    button.disabled = true;
-
-    showMessage(authMessage, 'Logging in...');
-
-    const email =
-        document.getElementById('loginEmail').value.trim();
-
-    const password =
-        document.getElementById('loginPassword').value;
-
-    try {
-
-        const { data, error } =
-            await supabase.auth.signInWithPassword({
-                email,
-                password
-            });
-
-        if (error) throw error;
-
-        event.target.reset();
-
-        await loadDashboard(data.user);
-
-        showMessage(authMessage,
-            'Login successful!', 'success');
-
-    } catch (error) {
-        showMessage(authMessage, error.message, 'error');
-    } finally {
-        button.disabled = false;
-    }
-});
-
-// FORGOT PASSWORD
-document.getElementById('resetBtn')
-.addEventListener('click', async () => {
-
-    const email =
-        document.getElementById('loginEmail').value.trim();
-
-    if (!email) {
-        showMessage(authMessage,
-            'Enter your email address in the login field first.',
-            'error');
-        return;
-    }
-
-    const { error } = await supabase.auth.resetPasswordForEmail(
-        email,
-        {
-            redirectTo:
-            'https://musaabbaplaza001.github.io/Musa-Abba-Data/'
-        }
+  if (error) {
+    console.error('Wallet loading error:', error.message);
+    $('walletBalance').textContent = 'Unavailable';
+    showMessage(
+      'dashboardMessage',
+      'Wallet could not be loaded. Please check your Supabase wallet table, permissions and RLS policy.',
+      'error'
     );
+    return;
+  }
 
-    if (error) {
-        showMessage(authMessage, error.message, 'error');
+  if (!data) {
+    $('walletBalance').textContent = 'Not Found';
+    $('walletCurrency').textContent = 'Wallet record not found';
+    showMessage(
+      'dashboardMessage',
+      'Your wallet record was not found. Please check the wallet creation trigger in Supabase.',
+      'info'
+    );
+    return;
+  }
+
+  $('walletBalance').textContent = formatNaira(data.balance);
+  $('walletCurrency').textContent = data.currency || 'NGN';
+  clearMessage('dashboardMessage');
+}
+
+async function loadDashboard(user) {
+  if (!user || !currentUser || user.id !== currentUser.id) return;
+
+  const loadId = ++dashboardLoadId;
+
+  await loadProfile(user);
+
+  if (loadId !== dashboardLoadId || !currentUser ||
+      currentUser.id !== user.id) return;
+
+  await loadWallet(user);
+}
+
+$('showSignup').addEventListener('click', showSignupPanel);
+$('showLogin').addEventListener('click', showLoginPanel);
+
+$('signupForm').addEventListener('submit', async (event) => {
+  event.preventDefault();
+
+  const fullName = $('signupName').value.trim();
+  const email = $('signupEmail').value.trim();
+  const password = $('signupPassword').value;
+
+  if (!fullName || !email || password.length < 6) {
+    showMessage('authMessage', 'Please enter your name, a valid email and a password of at least 6 characters.', 'error');
+    return;
+  }
+
+  setButtonLoading('signupBtn', true, 'Create Account');
+  clearMessage('authMessage');
+
+  try {
+    const { data, error } = await supabase.auth.signUp({
+      email,
+      password,
+      options: {
+        data: { full_name: fullName },
+        emailRedirectTo: window.location.origin + window.location.pathname
+      }
+    });
+
+    if (error) throw error;
+
+    if (data.session) {
+      showMessage('authMessage', 'Account created successfully!', 'success');
     } else {
-        showMessage(authMessage,
-            'Password reset link sent. Check your email.',
-            'success');
+      showMessage(
+        'authMessage',
+        'Account created. Please check your email and confirm your account before logging in.',
+        'success'
+      );
+      $('signupForm').reset();
+      showLoginPanel();
+      showMessage(
+        'authMessage',
+        'Account created. Check your email for the confirmation link, then log in.',
+        'success'
+      );
     }
+  } catch (error) {
+    showMessage('authMessage', error.message || 'Account creation failed.', 'error');
+  } finally {
+    setButtonLoading('signupBtn', false, 'Create Account');
+  }
 });
 
-// REFRESH WALLET
-document.getElementById('refreshWalletBtn')
-.addEventListener('click', async () => {
+$('loginForm').addEventListener('submit', async (event) => {
+  event.preventDefault();
 
-    const button =
-        document.getElementById('refreshWalletBtn');
+  const email = $('loginEmail').value.trim();
+  const password = $('loginPassword').value;
 
-    button.disabled = true;
+  setButtonLoading('loginBtn', true, 'Login');
+  clearMessage('authMessage');
 
-    try {
-        const { data, error } = await supabase.auth.getUser();
+  try {
+    const { error } = await supabase.auth.signInWithPassword({
+      email,
+      password
+    });
 
-        if (error) throw error;
+    if (error) throw error;
 
-        if (!data.user) {
-            showMessage(dashboardMessage,
-                'Please login again.', 'error');
-            return;
-        }
-
-        await loadWallet(data.user);
-
-    } catch (error) {
-        showMessage(dashboardMessage, error.message, 'error');
-    } finally {
-        button.disabled = false;
-    }
+    showMessage('authMessage', 'Login successful.', 'success');
+  } catch (error) {
+    showMessage('authMessage', error.message || 'Login failed.', 'error');
+  } finally {
+    setButtonLoading('loginBtn', false, 'Login');
+  }
 });
 
-// LOGOUT
-document.getElementById('logoutBtn')
-.addEventListener('click', async () => {
+$('forgotBtn').addEventListener('click', async () => {
+  const email = $('loginEmail').value.trim();
 
-    const button = document.getElementById('logoutBtn');
-    button.disabled = true;
+  if (!email) {
+    showMessage('authMessage', 'Enter your email address in the email field first.', 'info');
+    return;
+  }
 
-    try {
-        const { error } = await supabase.auth.signOut();
+  try {
+    const { error } = await supabase.auth.resetPasswordForEmail(email, {
+      redirectTo: window.location.origin + window.location.pathname
+    });
 
-        if (error) throw error;
+    if (error) throw error;
 
-        showUser(null);
-
-        showMessage(authMessage,
-            'You have logged out successfully.', 'success');
-
-    } catch (error) {
-        showMessage(dashboardMessage, error.message, 'error');
-    } finally {
-        button.disabled = false;
-    }
+    showMessage('authMessage', 'If the email is registered, a password reset link will be sent. Check your inbox.', 'success');
+  } catch (error) {
+    showMessage('authMessage', error.message || 'Could not send password reset email.', 'error');
+  }
 });
 
-// AIRTIME FORM - NO REAL PURCHASE YET
-document.getElementById('airtimeForm')
-.addEventListener('submit', (event) => {
+$('logoutBtn').addEventListener('click', async () => {
+  $('logoutBtn').disabled = true;
 
-    event.preventDefault();
+  try {
+    const { error } = await supabase.auth.signOut();
+    if (error) throw error;
 
-    showMessage(dashboardMessage,
-        'Airtime provider API is not connected yet. No transaction was made.',
-        'error');
+    showLoginPanel();
+    showMessage('authMessage', 'You have logged out successfully.', 'success');
+  } catch (error) {
+    showMessage('dashboardMessage', error.message || 'Logout failed.', 'error');
+  } finally {
+    $('logoutBtn').disabled = false;
+  }
 });
 
-// DATA FORM - NO REAL PURCHASE YET
-document.getElementById('dataForm')
-.addEventListener('submit', (event) => {
+$('refreshWalletBtn').addEventListener('click', async () => {
+  if (!currentUser) return;
 
-    event.preventDefault();
+  $('refreshWalletBtn').disabled = true;
+  $('refreshWalletBtn').textContent = 'Refreshing...';
 
-    showMessage(dashboardMessage,
-        'Data provider API is not connected yet. No transaction was made.',
-        'error');
+  try {
+    await loadWallet(currentUser);
+  } finally {
+    $('refreshWalletBtn').disabled = false;
+    $('refreshWalletBtn').textContent = 'Refresh Wallet';
+  }
 });
 
-// CHECK EXISTING SESSION
+$('airtimeForm').addEventListener('submit', (event) => {
+  event.preventDefault();
+
+  showMessage(
+    'airtimeMessage',
+    'This is a demo only. No airtime has been purchased and no money has been deducted.',
+    'info'
+  );
+});
+
+$('dataForm').addEventListener('submit', (event) => {
+  event.preventDefault();
+
+  showMessage(
+    'dataMessage',
+    'This is a demo only. No data has been purchased and no money has been deducted.',
+    'info'
+  );
+});
+
+supabase.auth.onAuthStateChange((_event, session) => {
+  const user = session?.user || null;
+  showDashboard(user);
+
+  if (user) {
+    Promise.resolve().then(() => loadDashboard(user));
+  } else {
+    dashboardLoadId++;
+  }
+});
+
 async function initializeApp() {
-
+  try {
     const { data, error } = await supabase.auth.getSession();
 
-    if (error) {
-        showMessage(authMessage, error.message, 'error');
-        return;
-    }
+    if (error) throw error;
 
     const user = data.session?.user || null;
+    showDashboard(user);
 
     if (user) {
-        await loadDashboard(user);
-    } else {
-        showUser(null);
+      await loadDashboard(user);
     }
+  } catch (error) {
+    console.error('Session error:', error.message);
+    showMessage('authMessage', 'Unable to check your login session. Please refresh the page.', 'error');
+  }
 }
 
-// AUTH STATE LISTENER
-supabase.auth.onAuthStateChange((event, session) => {
-
-    const user = session?.user || null;
-
-    showUser(user);
-
-    if (user) {
-        // Run dashboard loading outside the auth callback.
-        Promise.resolve().then(() => loadDashboard(user));
-    }
-});
-
 initializeApp();
-
 </script>
 
 </body>
