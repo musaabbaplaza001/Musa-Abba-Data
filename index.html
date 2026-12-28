@@ -4,152 +4,181 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="MUSA ABBA DATA - Fast, Easy and Reliable Airtime and Data Services.">
-<title>MUSA ABBA DATA | VTU Platform</title>
-
+<meta name="theme-color" content="#071b33">
+<title>MUSA ABBA DATA | Airtime & Data VTU</title>
 <style>
-:root {
-  --navy: #071b33;
-  --navy2: #102b49;
-  --gold: #f4b329;
-  --white: #ffffff;
-  --light: #f3f6fa;
-  --text: #172536;
-  --muted: #68788a;
-  --danger: #c62828;
-  --success: #16834a;
+:root{
+  --navy:#071b33;
+  --navy2:#102b49;
+  --gold:#f4b329;
+  --light:#f3f6fa;
+  --white:#ffffff;
+  --muted:#68778a;
+  --green:#16834a;
+  --red:#c0392b;
+  --border:#dce3eb;
 }
-* { margin:0; padding:0; box-sizing:border-box; }
-body {
-  font-family: Arial, sans-serif;
-  background: var(--light);
-  color: var(--text);
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--light);
+  color:#172334;
+  line-height:1.6;
 }
-header {
-  background: var(--navy);
-  color: white;
-  padding: 18px 5%;
+header{
+  background:var(--navy);
+  color:white;
+  padding:18px 5%;
   display:flex;
   justify-content:space-between;
   align-items:center;
   flex-wrap:wrap;
   gap:12px;
 }
-.logo { font-size:21px; font-weight:bold; color:var(--gold); }
-.tagline { font-size:12px; margin-top:5px; color:#ddd; }
-nav { display:flex; gap:15px; flex-wrap:wrap; }
-nav a {
+.brand{font-size:21px;font-weight:800;letter-spacing:1px}
+.brand span{color:var(--gold)}
+.tagline{font-size:12px;color:#d5dfeb}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{
   color:white;
   text-decoration:none;
   font-size:14px;
+  font-weight:600;
 }
-nav a:hover { color:var(--gold); }
-.hero {
-  background:linear-gradient(120deg,var(--navy),var(--navy2));
+nav a:hover{color:var(--gold)}
+.hero{
+  background:linear-gradient(135deg,var(--navy),var(--navy2));
   color:white;
   text-align:center;
-  padding:55px 18px;
+  padding:65px 20px;
 }
-.hero h1 { font-size:30px; margin-bottom:12px; }
-.hero p { line-height:1.7; max-width:650px; margin:auto; }
-.hero strong { color:var(--gold); }
-.container {
-  width:92%;
-  max-width:900px;
-  margin:25px auto;
+.hero h1{font-size:clamp(27px,5vw,43px);margin:0 0 12px}
+.hero p{max-width:650px;margin:0 auto 20px;color:#dce5ef}
+.hero strong{color:var(--gold)}
+.container{width:92%;max-width:1050px;margin:30px auto}
+.section-title{
+  color:var(--navy);
+  text-align:center;
+  margin-bottom:20px;
 }
-.card {
+.card{
   background:white;
   padding:22px;
-  border-radius:12px;
-  margin-bottom:20px;
+  border-radius:13px;
   box-shadow:0 3px 14px rgba(0,0,0,.06);
+  margin-bottom:20px;
 }
-h2 { color:var(--navy); margin-bottom:15px; }
-h3 { color:var(--navy); margin-bottom:10px; }
-input, select {
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:18px;
+}
+input,select{
+  display:block;
   width:100%;
   padding:13px;
   margin:8px 0 14px;
-  border:1px solid #ccd4df;
-  border-radius:7px;
+  border:1px solid var(--border);
+  border-radius:8px;
   font-size:15px;
   background:white;
 }
-button {
+input:focus,select:focus{
+  outline:2px solid var(--gold);
+  border-color:var(--gold);
+}
+label{font-size:14px;font-weight:700;color:var(--navy)}
+button{
   border:0;
-  padding:12px 18px;
-  border-radius:7px;
+  border-radius:8px;
+  padding:12px 17px;
   background:var(--gold);
   color:var(--navy);
-  font-size:15px;
-  font-weight:bold;
+  font-weight:800;
   cursor:pointer;
-}
-button:hover { opacity:.9; }
-button:disabled { opacity:.6; cursor:not-allowed; }
-.secondary {
-  background:var(--navy);
-  color:white;
-}
-.danger { background:#b3261e; color:white; }
-.small-btn { padding:9px 12px; font-size:13px; }
-.hidden { display:none !important; }
-.message {
-  padding:12px;
-  border-radius:7px;
-  margin:12px 0;
-  display:none;
-  line-height:1.5;
   font-size:14px;
 }
-.message.success { display:block; background:#e7f6ed; color:#126638; }
-.message.error { display:block; background:#fdeaea; color:#a51e1e; }
-.message.info { display:block; background:#eaf2fc; color:#174b82; }
-.balance {
+button:hover{filter:brightness(.95)}
+button:disabled{opacity:.55;cursor:not-allowed}
+.secondary{
   background:var(--navy);
   color:white;
-  padding:23px;
+}
+.danger{
+  background:#fce8e6;
+  color:var(--red);
+}
+.full{width:100%}
+.small-btn{padding:8px 12px}
+.hidden{display:none!important}
+.message{
+  padding:12px;
+  border-radius:8px;
+  margin:12px 0;
+  font-size:14px;
+  display:none;
+  overflow-wrap:anywhere;
+}
+.message.success{display:block;background:#e5f6ec;color:#17663b}
+.message.error{display:block;background:#fdebea;color:#a32620}
+.message.info{display:block;background:#eaf2fb;color:#174a78}
+.muted{color:var(--muted);font-size:13px}
+.gold{color:var(--gold)}
+.stat{
+  background:var(--navy);
+  color:white;
+  padding:20px;
   border-radius:12px;
 }
-.balance h2 { color:var(--gold); }
-.balance .amount { font-size:30px; font-weight:bold; margin:12px 0; }
-.grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:15px;
-}
-.service {
-  border:1px solid #e1e6ed;
+.stat h3{margin:0;color:#dce5ef;font-size:14px}
+.stat p{font-size:25px;font-weight:800;margin:8px 0 0;overflow-wrap:anywhere}
+.account-id{font-size:12px;overflow-wrap:anywhere;color:#dce5ef}
+.network{
+  background:white;
+  border:1px solid var(--border);
   border-radius:10px;
-  padding:18px;
+  padding:16px;
+  text-align:center;
+  font-weight:800;
+  color:var(--navy);
 }
-.service p { color:var(--muted); line-height:1.5; font-size:14px; }
-.note {
-  background:#fff7df;
+.notice{
   border-left:4px solid var(--gold);
+  background:#fff8e7;
   padding:13px;
   border-radius:5px;
-  line-height:1.5;
   font-size:13px;
-  margin:12px 0;
 }
-footer {
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:650px}
+th,td{
+  padding:12px;
+  text-align:left;
+  border-bottom:1px solid var(--border);
+  font-size:13px;
+}
+th{background:var(--navy);color:white}
+.status{font-weight:800;text-transform:capitalize}
+.status.success{color:var(--green)}
+.status.failed{color:var(--red)}
+.status.pending{color:#9a6900}
+.empty{text-align:center;padding:25px;color:var(--muted)}
+footer{
   background:var(--navy);
   color:white;
   text-align:center;
-  padding:25px 12px;
-  margin-top:40px;
-  font-size:13px;
-  line-height:1.8;
+  padding:28px 15px;
+  margin-top:45px;
 }
-label { font-size:14px; font-weight:bold; color:var(--navy); }
-.action-row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
-@media(max-width:600px) {
-  header { justify-content:center; text-align:center; }
-  nav { justify-content:center; }
-  .hero h1 { font-size:24px; }
-  .container { width:94%; }
+footer p{margin:5px}
+hr{border:0;border-top:1px solid var(--border);margin:20px 0}
+@media(max-width:600px){
+  header{justify-content:center;text-align:center}
+  nav{justify-content:center}
+  .hero{padding:48px 16px}
+  .card{padding:17px}
 }
 </style>
 </head>
@@ -158,390 +187,378 @@ label { font-size:14px; font-weight:bold; color:var(--navy); }
 
 <header>
   <div>
-    <div class="logo">MUSA ABBA DATA</div>
+    <div class="brand">MUSA ABBA <span>DATA</span></div>
     <div class="tagline">Your Reliability Is Our Priority.</div>
   </div>
   <nav>
     <a href="#home">Home</a>
     <a href="#services">Services</a>
     <a href="#account">Account</a>
+    <a href="#about">About</a>
   </nav>
 </header>
 
 <section class="hero" id="home">
   <h1>DATA & AIRTIME VTU PLATFORM</h1>
-  <p>
-    Fast, Easy and Reliable Airtime and Data Services.
-    Enjoy convenient services across Nigeria.
-    <br><strong>Your Reliability Is Our Priority.</strong>
-  </p>
+  <p>Fast, Easy and Reliable Airtime and Data Services.</p>
+  <p><strong>Your Reliability Is Our Priority.</strong></p>
+  <a href="#account"><button>Get Started</button></a>
 </section>
 
 <main class="container">
 
-  <section class="card" id="account">
-    <div id="authSection">
-      <h2>Welcome to MUSA ABBA DATA</h2>
-      <p>Create an account or log in to access your dashboard.</p>
+<!-- AUTHENTICATION -->
+<section id="account">
+  <h2 class="section-title">User Account</h2>
 
-      <div id="authMessage" class="message"></div>
+  <div id="authSection" class="card">
+    <div id="authMessage" class="message"></div>
 
-      <div id="loginPanel">
-        <h3>Login to Your Account</h3>
+    <div id="loginPanel">
+      <h3>Login to Your Account</h3>
 
-        <form id="loginForm">
-          <label>Email Address</label>
-          <input type="email" id="loginEmail" required autocomplete="email">
+      <form id="loginForm">
+        <label>Email Address</label>
+        <input id="loginEmail" type="email" required
+          autocomplete="email" placeholder="Enter your email">
 
-          <label>Password</label>
-          <input type="password" id="loginPassword" required autocomplete="current-password">
+        <label>Password</label>
+        <input id="loginPassword" type="password" required
+          autocomplete="current-password" placeholder="Enter password">
 
-          <button type="submit" id="loginBtn">Login</button>
-        </form>
+        <button class="full" id="loginButton" type="submit">Login</button>
+      </form>
 
-        <p style="margin-top:15px;">
-          Don't have an account?
-          <button type="button" class="secondary small-btn" id="showSignup">
-            Create Account
-          </button>
-        </p>
-
-        <p style="margin-top:12px;">
-          <button type="button" class="small-btn" id="forgotBtn">
-            Forgot Password?
-          </button>
-        </p>
-      </div>
-
-      <div id="signupPanel" class="hidden">
-        <h3>Create Your Account</h3>
-
-        <form id="signupForm">
-          <label>Full Name</label>
-          <input type="text" id="signupName" required autocomplete="name">
-
-          <label>Email Address</label>
-          <input type="email" id="signupEmail" required autocomplete="email">
-
-          <label>Password</label>
-          <input type="password" id="signupPassword" minlength="6" required autocomplete="new-password">
-
-          <button type="submit" id="signupBtn">Create Account</button>
-        </form>
-
-        <p style="margin-top:15px;">
-          Already registered?
-          <button type="button" class="secondary small-btn" id="showLogin">
-            Login
-          </button>
-        </p>
-      </div>
+      <p class="muted">
+        Don't have an account?
+        <a href="#" id="showSignup">Create Account</a>
+      </p>
+      <button type="button" class="secondary full" id="forgotPassword">
+        Forgot Password?
+      </button>
     </div>
 
-    <div id="dashboard" class="hidden">
-      <div class="action-row" style="justify-content:space-between;">
-        <div>
-          <h2>My Dashboard</h2>
-          <p id="welcomeText">Welcome!</p>
-        </div>
-        <button type="button" class="danger small-btn" id="logoutBtn">
-          Logout
+    <div id="signupPanel" class="hidden">
+      <h3>Create New Account</h3>
+
+      <form id="signupForm">
+        <label>Full Name</label>
+        <input id="signupName" type="text" required
+          autocomplete="name" placeholder="Enter your full name">
+
+        <label>Email Address</label>
+        <input id="signupEmail" type="email" required
+          autocomplete="email" placeholder="Enter your email">
+
+        <label>Password</label>
+        <input id="signupPassword" type="password" required
+          minlength="6" autocomplete="new-password"
+          placeholder="Create a password">
+
+        <button class="full" id="signupButton" type="submit">
+          Create Account
         </button>
-      </div>
+      </form>
 
-      <div id="dashboardMessage" class="message"></div>
+      <p class="muted">
+        Already registered?
+        <a href="#" id="showLogin">Login</a>
+      </p>
+    </div>
+  </div>
 
-      <div class="balance" style="margin-top:20px;">
-        <h2>My Wallet Balance</h2>
-        <div class="amount" id="walletBalance">₦0.00</div>
-        <p id="walletCurrency">NGN</p>
-        <button type="button" id="refreshWalletBtn" style="margin-top:15px;">
+  <!-- DASHBOARD -->
+  <div id="dashboard" class="hidden">
+
+    <div class="card">
+      <h2>Welcome, <span id="profileName">User</span></h2>
+      <p class="muted">Your MUSA ABBA DATA dashboard.</p>
+      <p><strong>Email:</strong> <span id="profileEmail">—</span></p>
+      <p><strong>Account ID:</strong></p>
+      <div class="account-id" id="accountId">Loading...</div>
+      <button type="button" class="secondary small-btn" id="copyAccountId">
+        Copy Account ID
+      </button>
+    </div>
+
+    <div class="grid">
+      <div class="stat">
+        <h3>Wallet Balance</h3>
+        <p id="walletBalance">₦0.00</p>
+        <div id="walletCurrency" class="account-id">NGN</div>
+        <button type="button" id="refreshWallet" class="small-btn">
           Refresh Wallet
         </button>
       </div>
 
-      <div class="card" style="margin-top:20px;box-shadow:none;border:1px solid #e1e6ed;">
-        <h3>My Profile</h3>
-        <p><strong>Name:</strong> <span id="profileName">Loading...</span></p>
-        <p style="margin-top:10px;"><strong>Email:</strong> <span id="profileEmail">Loading...</span></p>
+      <div class="stat">
+        <h3>Account Status</h3>
+        <p style="font-size:20px">Active</p>
+        <div class="account-id">Supabase Authentication</div>
       </div>
     </div>
-  </section>
 
-  <section class="card hidden" id="services">
-    <h2>Our Services</h2>
-    <div class="grid">
-      <div class="service">
-        <h3>Buy Airtime</h3>
-        <p>MTN, Airtel, Glo and 9mobile airtime services.</p>
-      </div>
-      <div class="service">
-        <h3>Buy Data</h3>
-        <p>Convenient data services for supported networks.</p>
-      </div>
-      <div class="service">
-        <h3>Wallet</h3>
-        <p>View your wallet balance securely.</p>
-      </div>
+    <div id="dashboardMessage" class="message"></div>
+
+    <div class="card">
+      <h3>Account Services</h3>
+      <p class="muted">
+        Your account profile and wallet information are retrieved
+        from your Supabase account.
+      </p>
+      <button type="button" class="danger" id="logoutButton">
+        Logout
+      </button>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="card hidden" id="purchaseSection">
-    <h2>Airtime Request</h2>
-    <div class="note">
-      Demo form only. Airtime purchases are not connected yet.
-      No payment or wallet deduction will take place.
+<!-- SERVICES -->
+<section id="services" class="container">
+  <h2 class="section-title">Our Services</h2>
+
+  <div class="grid">
+    <div class="network">MTN</div>
+    <div class="network">AIRTEL</div>
+    <div class="network">GLO</div>
+    <div class="network">9MOBILE</div>
+  </div>
+
+  <div class="notice" style="margin-top:20px">
+    Airtime and data ordering are currently in demonstration mode.
+    Live VTU provider integration has not yet been activated.
+    No wallet deduction or real purchase will take place.
+  </div>
+
+  <div class="grid" style="margin-top:20px">
+    <div class="card">
+      <h3>Airtime Purchase</h3>
+      <form id="airtimeForm">
+        <label>Network</label>
+        <select id="airtimeNetwork" required>
+          <option value="">Select Network</option>
+          <option>MTN</option>
+          <option>Airtel</option>
+          <option>Glo</option>
+          <option>9mobile</option>
+        </select>
+
+        <label>Phone Number</label>
+        <input id="airtimePhone" type="tel" inputmode="numeric"
+          pattern="[0-9]{11}" maxlength="11" required
+          placeholder="11-digit phone number">
+
+        <label>Amount (₦)</label>
+        <input id="airtimeAmount" type="number" min="50"
+          step="1" required placeholder="Minimum ₦50">
+
+        <button class="full" type="submit">Test Airtime Form</button>
+      </form>
+      <div id="airtimeMessage" class="message"></div>
     </div>
-    <form id="airtimeForm">
-      <label>Select Network</label>
-      <select id="airtimeNetwork" required>
-        <option value="">Choose Network</option>
-        <option>MTN</option>
-        <option>Airtel</option>
-        <option>Glo</option>
-        <option>9mobile</option>
-      </select>
 
-      <label>Phone Number</label>
-      <input type="tel" id="airtimePhone" placeholder="08012345678" required>
+    <div class="card">
+      <h3>Data Purchase</h3>
+      <form id="dataForm">
+        <label>Network</label>
+        <select id="dataNetwork" required>
+          <option value="">Select Network</option>
+          <option>MTN</option>
+          <option>Airtel</option>
+          <option>Glo</option>
+          <option>9mobile</option>
+        </select>
 
-      <label>Amount (₦)</label>
-      <input type="number" id="airtimeAmount" min="50" step="1" required>
+        <label>Phone Number</label>
+        <input id="dataPhone" type="tel" inputmode="numeric"
+          pattern="[0-9]{11}" maxlength="11" required
+          placeholder="11-digit phone number">
 
-      <button type="submit">Submit Demo Request</button>
-    </form>
-    <div id="airtimeMessage" class="message"></div>
-  </section>
+        <label>Data Plan</label>
+        <select id="dataPlan" required>
+          <option value="">Select Data Plan</option>
+          <option value="500MB">500MB</option>
+          <option value="1GB">1GB</option>
+          <option value="2GB">2GB</option>
+          <option value="5GB">5GB</option>
+        </select>
 
-  <section class="card hidden" id="dataSection">
-    <h2>Data Request</h2>
-    <div class="note">
-      Demo form only. Data purchases are not connected yet.
-      No payment or wallet deduction will take place.
+        <button class="full" type="submit">Test Data Form</button>
+      </form>
+      <div id="dataMessage" class="message"></div>
     </div>
-    <form id="dataForm">
-      <label>Select Network</label>
-      <select id="dataNetwork" required>
-        <option value="">Choose Network</option>
-        <option>MTN</option>
-        <option>Airtel</option>
-        <option>Glo</option>
-        <option>9mobile</option>
-      </select>
+  </div>
+</section>
 
-      <label>Phone Number</label>
-      <input type="tel" id="dataPhone" placeholder="08012345678" required>
+<!-- TRANSACTION HISTORY -->
+<section id="historySection" class="container hidden">
+  <h2 class="section-title">Transaction History</h2>
 
-      <label>Select Data Plan</label>
-      <select id="dataPlan" required>
-        <option value="">Choose a plan</option>
-        <option>500MB</option>
-        <option>1GB</option>
-        <option>2GB</option>
-        <option>3GB</option>
-        <option>5GB</option>
-        <option>10GB</option>
-      </select>
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;
+      align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <h3>My Transactions</h3>
+        <p class="muted">Your latest transaction records.</p>
+      </div>
+      <button type="button" id="refreshHistory">Refresh History</button>
+    </div>
 
-      <button type="submit">Submit Demo Request</button>
-    </form>
-    <div id="dataMessage" class="message"></div>
-  </section>
+    <div id="historyMessage" class="message"></div>
 
-  <section class="card hidden" id="historySection">
-    <h2>Transaction History</h2>
-    <p>Transaction history will appear here after we connect the secure transaction system.</p>
-  </section>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Type</th>
+            <th>Network</th>
+            <th>Phone</th>
+            <th>Amount</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="transactionRows">
+          <tr><td colspan="6" class="empty">Loading transactions...</td></tr>
+        </tbody>
+      </table>
+    </div>
 
-  <section class="card">
-    <h2>About Us</h2>
-    <p style="line-height:1.7;">
-      MUSA ABBA DATA is committed to providing fast, easy and reliable
-      airtime and data services. Our goal is to make digital services
-      convenient and accessible across Nigeria.
+    <p class="muted">
+      Only transaction records belonging to your signed-in account
+      can be displayed.
     </p>
-  </section>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="container">
+  <h2 class="section-title">About MUSA ABBA DATA</h2>
+  <div class="card">
+    <h3>Our Mission</h3>
+    <p>
+      MUSA ABBA DATA is designed to provide convenient, affordable
+      and reliable airtime and data services across Nigeria.
+    </p>
+    <p>
+      We are committed to making digital services easier and more
+      accessible to our customers.
+    </p>
+    <p><strong>Your Reliability Is Our Priority.</strong></p>
+  </div>
+</section>
 
 </main>
 
 <footer>
-  <strong>MUSA ABBA DATA</strong><br>
-  Your Reliability Is Our Priority.<br>
-  © 2026 MUSA ABBA DATA. All Rights Reserved.
+  <h3>MUSA ABBA DATA</h3>
+  <p>Your Reliability Is Our Priority.</p>
+  <p>© 2026 Musa Abba Data. All Rights Reserved.</p>
 </footer>
 
 <script type="module">
 import { createClient } from
-  'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+  "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
 
-const SUPABASE_URL = 'https://tllbpffnndvlwmgqiukn.supabase.co';
-const SUPABASE_KEY = 'sb_publishable_q-njIWy0UZ9pcetV1QJD-g_g3y3p1s9';
+/* SUPABASE CONNECTION */
+const SUPABASE_URL =
+  "https://tllbpffnndvlwmgqiukn.supabase.co";
 
-const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+const SUPABASE_ANON_KEY =
+  "sb_publishable_q-njIWy0UZ9pcetV1QJD-g_g3y3p1s9";
 
+const supabase = createClient(
+  SUPABASE_URL,
+  SUPABASE_ANON_KEY
+);
+
+/* ELEMENTS */
 const $ = (id) => document.getElementById(id);
 
 let currentUser = null;
-let dashboardLoadId = 0;
+let dashboardRequest = 0;
+let historyRequest = 0;
 
-function showMessage(id, message, type = 'info') {
-  const element = $(id);
+function showMessage(element, message, type = "info") {
   element.textContent = message;
-  element.className = 'message ' + type;
+  element.className = "message " + type;
 }
 
-function clearMessage(id) {
-  const element = $(id);
-  element.textContent = '';
-  element.className = 'message';
+function clearMessage(element) {
+  element.textContent = "";
+  element.className = "message";
 }
 
-function setButtonLoading(buttonId, loading, normalText) {
-  const button = $(buttonId);
+function setButtonLoading(button, loading, normalText) {
   button.disabled = loading;
-  button.textContent = loading ? 'Please wait...' : normalText;
+  button.textContent = loading ? "Please wait..." : normalText;
 }
 
 function showLoginPanel() {
-  $('loginPanel').classList.remove('hidden');
-  $('signupPanel').classList.add('hidden');
-  clearMessage('authMessage');
+  $("loginPanel").classList.remove("hidden");
+  $("signupPanel").classList.add("hidden");
+  clearMessage($("authMessage"));
 }
 
 function showSignupPanel() {
-  $('loginPanel').classList.add('hidden');
-  $('signupPanel').classList.remove('hidden');
-  clearMessage('authMessage');
+  $("loginPanel").classList.add("hidden");
+  $("signupPanel").classList.remove("hidden");
+  clearMessage($("authMessage"));
 }
 
-function showDashboard(user) {
-  currentUser = user || null;
+function showSignedOut() {
+  currentUser = null;
+  dashboardRequest++;
+  historyRequest++;
 
-  const signedIn = Boolean(currentUser);
+  $("authSection").classList.remove("hidden");
+  $("dashboard").classList.add("hidden");
+  $("historySection").classList.add("hidden");
 
-  $('authSection').classList.toggle('hidden', signedIn);
-  $('dashboard').classList.toggle('hidden', !signedIn);
-
-  $('services').classList.toggle('hidden', !signedIn);
-  $('purchaseSection').classList.toggle('hidden', !signedIn);
-  $('dataSection').classList.toggle('hidden', !signedIn);
-  $('historySection').classList.toggle('hidden', !signedIn);
-
-  if (!signedIn) {
-    $('welcomeText').textContent = '';
-    $('profileName').textContent = '';
-    $('profileEmail').textContent = '';
-    $('walletBalance').textContent = '₦0.00';
-    $('walletCurrency').textContent = 'NGN';
-  } else {
-    $('welcomeText').textContent =
-      'Welcome, ' + (user.user_metadata?.full_name || user.email || 'User');
-  }
+  showLoginPanel();
 }
 
-function formatNaira(value) {
-  const amount = Number(value);
-  if (!Number.isFinite(amount)) return '₦0.00';
+function showSignedIn(user) {
+  currentUser = user;
 
-  return new Intl.NumberFormat('en-NG', {
-    style: 'currency',
-    currency: 'NGN',
-    minimumFractionDigits: 2
-  }).format(amount);
+  $("authSection").classList.add("hidden");
+  $("dashboard").classList.remove("hidden");
+  $("historySection").classList.remove("hidden");
+
+  $("profileEmail").textContent = user.email || "Not available";
+  $("accountId").textContent = user.id || "Not available";
+
+  loadDashboard(user.id);
 }
 
-async function loadProfile(user) {
-  $('profileName').textContent =
-    user.user_metadata?.full_name || 'User';
+/* SIGNUP */
+$("showSignup").addEventListener("click", (event) => {
+  event.preventDefault();
+  showSignupPanel();
+});
 
-  $('profileEmail').textContent = user.email || '';
+$("showLogin").addEventListener("click", (event) => {
+  event.preventDefault();
+  showLoginPanel();
+});
 
-  const { data, error } = await supabase
-    .from('profiles')
-    .select('full_name, email')
-    .eq('id', user.id)
-    .maybeSingle();
-
-  if (error) {
-    console.error('Profile loading error:', error.message);
-    return;
-  }
-
-  if (data) {
-    $('profileName').textContent =
-      data.full_name || user.user_metadata?.full_name || 'User';
-
-    $('profileEmail').textContent =
-      data.email || user.email || '';
-  }
-}
-
-async function loadWallet(user) {
-  $('walletBalance').textContent = 'Loading...';
-
-  const { data, error } = await supabase
-    .from('wallets')
-    .select('balance, currency')
-    .eq('user_id', user.id)
-    .maybeSingle();
-
-  if (error) {
-    console.error('Wallet loading error:', error.message);
-    $('walletBalance').textContent = 'Unavailable';
-    showMessage(
-      'dashboardMessage',
-      'Wallet could not be loaded. Please check your Supabase wallet table, permissions and RLS policy.',
-      'error'
-    );
-    return;
-  }
-
-  if (!data) {
-    $('walletBalance').textContent = 'Not Found';
-    $('walletCurrency').textContent = 'Wallet record not found';
-    showMessage(
-      'dashboardMessage',
-      'Your wallet record was not found. Please check the wallet creation trigger in Supabase.',
-      'info'
-    );
-    return;
-  }
-
-  $('walletBalance').textContent = formatNaira(data.balance);
-  $('walletCurrency').textContent = data.currency || 'NGN';
-  clearMessage('dashboardMessage');
-}
-
-async function loadDashboard(user) {
-  if (!user || !currentUser || user.id !== currentUser.id) return;
-
-  const loadId = ++dashboardLoadId;
-
-  await loadProfile(user);
-
-  if (loadId !== dashboardLoadId || !currentUser ||
-      currentUser.id !== user.id) return;
-
-  await loadWallet(user);
-}
-
-$('showSignup').addEventListener('click', showSignupPanel);
-$('showLogin').addEventListener('click', showLoginPanel);
-
-$('signupForm').addEventListener('submit', async (event) => {
+$("signupForm").addEventListener("submit", async (event) => {
   event.preventDefault();
 
-  const fullName = $('signupName').value.trim();
-  const email = $('signupEmail').value.trim();
-  const password = $('signupPassword').value;
+  const button = $("signupButton");
+  const fullName = $("signupName").value.trim();
+  const email = $("signupEmail").value.trim();
+  const password = $("signupPassword").value;
 
   if (!fullName || !email || password.length < 6) {
-    showMessage('authMessage', 'Please enter your name, a valid email and a password of at least 6 characters.', 'error');
+    showMessage($("authMessage"),
+      "Please provide your full name, valid email and a password of at least 6 characters.",
+      "error");
     return;
   }
 
-  setButtonLoading('signupBtn', true, 'Create Account');
-  clearMessage('authMessage');
+  setButtonLoading(button, true, "Create Account");
+  clearMessage($("authMessage"));
 
   try {
     const { data, error } = await supabase.auth.signUp({
@@ -549,43 +566,47 @@ $('signupForm').addEventListener('submit', async (event) => {
       password,
       options: {
         data: { full_name: fullName },
-        emailRedirectTo: window.location.origin + window.location.pathname
+        emailRedirectTo: window.location.origin +
+          window.location.pathname
       }
     });
 
     if (error) throw error;
 
+    $("signupForm").reset();
+
     if (data.session) {
-      showMessage('authMessage', 'Account created successfully!', 'success');
+      showMessage($("authMessage"),
+        "Your account has been created successfully.",
+        "success");
     } else {
-      showMessage(
-        'authMessage',
-        'Account created. Please check your email and confirm your account before logging in.',
-        'success'
-      );
-      $('signupForm').reset();
+      showMessage($("authMessage"),
+        "Registration received. Please check your email and confirm your account before logging in.",
+        "success");
       showLoginPanel();
-      showMessage(
-        'authMessage',
-        'Account created. Check your email for the confirmation link, then log in.',
-        'success'
-      );
+      showMessage($("authMessage"),
+        "Registration received. Please check your email and confirm your account before logging in.",
+        "success");
     }
   } catch (error) {
-    showMessage('authMessage', error.message || 'Account creation failed.', 'error');
+    showMessage($("authMessage"),
+      error.message || "Registration failed.",
+      "error");
   } finally {
-    setButtonLoading('signupBtn', false, 'Create Account');
+    setButtonLoading(button, false, "Create Account");
   }
 });
 
-$('loginForm').addEventListener('submit', async (event) => {
+/* LOGIN */
+$("loginForm").addEventListener("submit", async (event) => {
   event.preventDefault();
 
-  const email = $('loginEmail').value.trim();
-  const password = $('loginPassword').value;
+  const button = $("loginButton");
+  const email = $("loginEmail").value.trim();
+  const password = $("loginPassword").value;
 
-  setButtonLoading('loginBtn', true, 'Login');
-  clearMessage('authMessage');
+  setButtonLoading(button, true, "Login");
+  clearMessage($("authMessage"));
 
   try {
     const { error } = await supabase.auth.signInWithPassword({
@@ -594,112 +615,384 @@ $('loginForm').addEventListener('submit', async (event) => {
     });
 
     if (error) throw error;
-
-    showMessage('authMessage', 'Login successful.', 'success');
   } catch (error) {
-    showMessage('authMessage', error.message || 'Login failed.', 'error');
+    showMessage($("authMessage"),
+      error.message || "Login failed.",
+      "error");
   } finally {
-    setButtonLoading('loginBtn', false, 'Login');
+    setButtonLoading(button, false, "Login");
   }
 });
 
-$('forgotBtn').addEventListener('click', async () => {
-  const email = $('loginEmail').value.trim();
+/* FORGOT PASSWORD */
+$("forgotPassword").addEventListener("click", async () => {
+  const email = $("loginEmail").value.trim();
 
   if (!email) {
-    showMessage('authMessage', 'Enter your email address in the email field first.', 'info');
+    showMessage($("authMessage"),
+      "Enter your email address in the login email field first.",
+      "error");
     return;
   }
 
+  const button = $("forgotPassword");
+  setButtonLoading(button, true, "Forgot Password?");
+
   try {
     const { error } = await supabase.auth.resetPasswordForEmail(email, {
-      redirectTo: window.location.origin + window.location.pathname
+      redirectTo: window.location.origin +
+        window.location.pathname
     });
 
     if (error) throw error;
 
-    showMessage('authMessage', 'If the email is registered, a password reset link will be sent. Check your inbox.', 'success');
+    showMessage($("authMessage"),
+      "If the email is registered, password reset instructions will be sent to it. Check your inbox.",
+      "success");
   } catch (error) {
-    showMessage('authMessage', error.message || 'Could not send password reset email.', 'error');
+    showMessage($("authMessage"),
+      error.message || "Unable to request password reset.",
+      "error");
+  } finally {
+    setButtonLoading(button, false, "Forgot Password?");
   }
 });
 
-$('logoutBtn').addEventListener('click', async () => {
-  $('logoutBtn').disabled = true;
+/* DASHBOARD DATA */
+async function loadDashboard(userId) {
+  const request = ++dashboardRequest;
+
+  clearMessage($("dashboardMessage"));
+
+  await Promise.all([
+    loadProfile(userId, request),
+    loadWallet(userId, request),
+    loadHistory(userId)
+  ]);
+}
+
+async function loadProfile(userId, request) {
+  try {
+    const { data, error } = await supabase
+      .from("profiles")
+      .select("full_name, email")
+      .eq("id", userId)
+      .maybeSingle();
+
+    if (error) throw error;
+
+    if (request !== dashboardRequest ||
+        currentUser?.id !== userId) return;
+
+    $("profileName").textContent =
+      data?.full_name || "User";
+
+    $("profileEmail").textContent =
+      data?.email || currentUser?.email || "Not available";
+
+  } catch (error) {
+    if (request === dashboardRequest) {
+      showMessage($("dashboardMessage"),
+        "Profile information could not be loaded: " + error.message,
+        "error");
+    }
+  }
+}
+
+async function loadWallet(userId, request) {
+  $("walletBalance").textContent = "Loading...";
+
+  try {
+    const { data, error } = await supabase
+      .from("wallets")
+      .select("balance, currency")
+      .eq("user_id", userId)
+      .maybeSingle();
+
+    if (error) throw error;
+
+    if (request !== dashboardRequest ||
+        currentUser?.id !== userId) return;
+
+    if (!data) {
+      $("walletBalance").textContent = "₦0.00";
+      $("walletCurrency").textContent =
+        "Wallet record not found. Please contact support.";
+      return;
+    }
+
+    const balance = Number(data.balance || 0);
+    const currency = data.currency || "NGN";
+
+    $("walletBalance").textContent =
+      currency + " " + balance.toLocaleString("en-NG", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      });
+
+    $("walletCurrency").textContent = currency;
+
+  } catch (error) {
+    if (request === dashboardRequest) {
+      $("walletBalance").textContent = "Unavailable";
+      showMessage($("dashboardMessage"),
+        "Wallet could not be loaded: " + error.message,
+        "error");
+    }
+  }
+}
+
+/* WALLET REFRESH */
+$("refreshWallet").addEventListener("click", async () => {
+  if (!currentUser) return;
+
+  const button = $("refreshWallet");
+  setButtonLoading(button, true, "Refresh Wallet");
+
+  try {
+    const request = dashboardRequest;
+    await loadWallet(currentUser.id, request);
+  } finally {
+    setButtonLoading(button, false, "Refresh Wallet");
+  }
+});
+
+/* COPY ACCOUNT ID */
+$("copyAccountId").addEventListener("click", async () => {
+  const accountId = currentUser?.id;
+
+  if (!accountId) return;
+
+  try {
+    await navigator.clipboard.writeText(accountId);
+    showMessage($("dashboardMessage"),
+      "Account ID copied.",
+      "success");
+  } catch {
+    showMessage($("dashboardMessage"),
+      "Copy is not available in this browser. You can select the Account ID and copy it manually.",
+      "info");
+  }
+});
+
+/* TRANSACTION HISTORY */
+async function loadHistory(userId) {
+  const request = ++historyRequest;
+  const rows = $("transactionRows");
+
+  rows.replaceChildren();
+
+  const loadingRow = document.createElement("tr");
+  const loadingCell = document.createElement("td");
+  loadingCell.colSpan = 6;
+  loadingCell.className = "empty";
+  loadingCell.textContent = "Loading transactions...";
+  loadingRow.appendChild(loadingCell);
+  rows.appendChild(loadingRow);
+
+  clearMessage($("historyMessage"));
+
+  try {
+    const { data, error } = await supabase
+      .from("transaction_history")
+      .select(
+        "id, transaction_type, network, phone_number, amount, status, created_at"
+      )
+      .eq("user_id", userId)
+      .order("created_at", { ascending: false })
+      .limit(50);
+
+    if (error) throw error;
+
+    if (request !== historyRequest ||
+        currentUser?.id !== userId) return;
+
+    rows.replaceChildren();
+
+    if (!data || data.length === 0) {
+      const row = document.createElement("tr");
+      const cell = document.createElement("td");
+      cell.colSpan = 6;
+      cell.className = "empty";
+      cell.textContent = "No transaction records found yet.";
+      row.appendChild(cell);
+      rows.appendChild(row);
+      return;
+    }
+
+    data.forEach((transaction) => {
+      const row = document.createElement("tr");
+
+      const date = transaction.created_at
+        ? new Date(transaction.created_at).toLocaleString()
+        : "—";
+
+      const amount = Number(transaction.amount || 0)
+        .toLocaleString("en-NG", {
+          minimumFractionDigits: 2,
+          maximumFractionDigits: 2
+        });
+
+      const values = [
+        date,
+        transaction.transaction_type || "—",
+        transaction.network || "—",
+        transaction.phone_number || "—",
+        "₦" + amount
+      ];
+
+      values.forEach((value) => {
+        const cell = document.createElement("td");
+        cell.textContent = String(value);
+        row.appendChild(cell);
+      });
+
+      const statusCell = document.createElement("td");
+      const status = document.createElement("span");
+      const statusText = String(transaction.status || "pending")
+        .toLowerCase();
+
+      status.textContent = statusText;
+      status.className = "status " +
+        (["success", "failed", "pending"].includes(statusText)
+          ? statusText : "");
+
+      statusCell.appendChild(status);
+      row.appendChild(statusCell);
+      rows.appendChild(row);
+    });
+
+  } catch (error) {
+    if (request !== historyRequest ||
+        currentUser?.id !== userId) return;
+
+    rows.replaceChildren();
+
+    const row = document.createElement("tr");
+    const cell = document.createElement("td");
+    cell.colSpan = 6;
+    cell.className = "empty";
+    cell.textContent = "Unable to load transaction history.";
+    row.appendChild(cell);
+    rows.appendChild(row);
+
+    showMessage($("historyMessage"),
+      "Transaction history error: " + error.message,
+      "error");
+  }
+}
+
+/* REFRESH HISTORY */
+$("refreshHistory").addEventListener("click", async () => {
+  if (!currentUser) return;
+
+  const button = $("refreshHistory");
+  setButtonLoading(button, true, "Refresh History");
+
+  try {
+    await loadHistory(currentUser.id);
+  } finally {
+    setButtonLoading(button, false, "Refresh History");
+  }
+});
+
+/* DEMO AIRTIME FORM */
+$("airtimeForm").addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const network = $("airtimeNetwork").value;
+  const phone = $("airtimePhone").value.trim();
+  const amount = Number($("airtimeAmount").value);
+
+  if (!currentUser) {
+    showMessage($("airtimeMessage"),
+      "Please login before using this service.",
+      "error");
+    return;
+  }
+
+  if (!/^[0-9]{11}$/.test(phone) || amount < 50) {
+    showMessage($("airtimeMessage"),
+      "Enter a valid 11-digit phone number and amount of at least ₦50.",
+      "error");
+    return;
+  }
+
+  showMessage($("airtimeMessage"),
+    "Demo only: Your airtime details were checked, but no purchase was made and no wallet money was deducted. Live VTU service is not connected yet.",
+    "info");
+});
+
+/* DEMO DATA FORM */
+$("dataForm").addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const network = $("dataNetwork").value;
+  const phone = $("dataPhone").value.trim();
+  const plan = $("dataPlan").value;
+
+  if (!currentUser) {
+    showMessage($("dataMessage"),
+      "Please login before using this service.",
+      "error");
+    return;
+  }
+
+  if (!/^[0-9]{11}$/.test(phone) || !network || !plan) {
+    showMessage($("dataMessage"),
+      "Please enter a valid phone number, network and data plan.",
+      "error");
+    return;
+  }
+
+  showMessage($("dataMessage"),
+    "Demo only: Your data details were checked, but no data purchase was made and no wallet money was deducted. Live VTU service is not connected yet.",
+    "info");
+});
+
+/* LOGOUT */
+$("logoutButton").addEventListener("click", async () => {
+  const button = $("logoutButton");
+  setButtonLoading(button, true, "Logout");
 
   try {
     const { error } = await supabase.auth.signOut();
     if (error) throw error;
-
-    showLoginPanel();
-    showMessage('authMessage', 'You have logged out successfully.', 'success');
   } catch (error) {
-    showMessage('dashboardMessage', error.message || 'Logout failed.', 'error');
+    showMessage($("dashboardMessage"),
+      "Logout error: " + error.message,
+      "error");
   } finally {
-    $('logoutBtn').disabled = false;
+    setButtonLoading(button, false, "Logout");
   }
 });
 
-$('refreshWalletBtn').addEventListener('click', async () => {
-  if (!currentUser) return;
-
-  $('refreshWalletBtn').disabled = true;
-  $('refreshWalletBtn').textContent = 'Refreshing...';
-
-  try {
-    await loadWallet(currentUser);
-  } finally {
-    $('refreshWalletBtn').disabled = false;
-    $('refreshWalletBtn').textContent = 'Refresh Wallet';
-  }
-});
-
-$('airtimeForm').addEventListener('submit', (event) => {
-  event.preventDefault();
-
-  showMessage(
-    'airtimeMessage',
-    'This is a demo only. No airtime has been purchased and no money has been deducted.',
-    'info'
-  );
-});
-
-$('dataForm').addEventListener('submit', (event) => {
-  event.preventDefault();
-
-  showMessage(
-    'dataMessage',
-    'This is a demo only. No data has been purchased and no money has been deducted.',
-    'info'
-  );
-});
-
-supabase.auth.onAuthStateChange((_event, session) => {
-  const user = session?.user || null;
-  showDashboard(user);
-
-  if (user) {
-    Promise.resolve().then(() => loadDashboard(user));
+/* AUTH STATE */
+supabase.auth.onAuthStateChange((event, session) => {
+  if (session?.user) {
+    showSignedIn(session.user);
   } else {
-    dashboardLoadId++;
+    showSignedOut();
   }
 });
 
+/* INITIAL SESSION CHECK */
 async function initializeApp() {
   try {
     const { data, error } = await supabase.auth.getSession();
 
     if (error) throw error;
 
-    const user = data.session?.user || null;
-    showDashboard(user);
-
-    if (user) {
-      await loadDashboard(user);
+    if (data.session?.user) {
+      showSignedIn(data.session.user);
+    } else {
+      showSignedOut();
     }
   } catch (error) {
-    console.error('Session error:', error.message);
-    showMessage('authMessage', 'Unable to check your login session. Please refresh the page.', 'error');
+    showSignedOut();
+    showMessage($("authMessage"),
+      "Unable to check login session: " + error.message,
+      "error");
   }
 }
 
